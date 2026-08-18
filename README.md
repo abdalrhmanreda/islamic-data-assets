@@ -24,6 +24,17 @@ Here is the index of available files and a summary of what they contain:
 | [`explore.json`](./explore.json) | 1.3 KB | Categories/features configuration for home dashboard exploratory tabs. |
 | [`hadiths/books.json`](./hadiths/books.json) | 29.6 KB | Sahih Al-Bukhari books and chapters mapping. |
 | [`hadiths/hadiths.json`](./hadiths/hadiths.json) | 18.3 MB | Full Sahih Al-Bukhari Hadiths collection with Arabic text, translation, narrator, and book reference. |
+| [`tafser/muyassar.json`](./tafser/muyassar.json) | 2.94 MB | Simplified Tafseer (التفسير الميسر) - short, clear explanations of Quranic verses. |
+| [`tafser/saady.json`](./tafser/saady.json) | 6.60 MB | Tafseer Al-Saadi (تفسير السعدي) - modern, easy-to-understand, focus on spiritual lessons. |
+| [`tafser/katheer.json`](./tafser/katheer.json) | 15.90 MB | Tafseer Ibn Kathir (تفسير ابن كثير) - classical Hadith-based exegesis. |
+| [`tafser/qortoby.json`](./tafser/qortoby.json) | 20.30 MB | Tafseer Al-Qurtubi (تفسير القرطبي) - focus on legal rulings and linguistics. |
+| [`tafser/tabary.json`](./tafser/tabary.json) | 35.92 MB | Tafseer Al-Tabari (تفسير الطبري) - the ultimate classical narration-based Tafseer. |
+| [`tafser/baghawy.json`](./tafser/baghawy.json) | 8.17 MB | Tafseer Al-Baghawi (تفسير البغوي) - classic narration-based summary. |
+| [`tafser/waseet.json`](./tafser/waseet.json) | 19.49 MB | Tafseer Al-Waseet by Tantawi (التفسير الوسيط لطنطاوي) - modern comprehensive exegesis. |
+| [`tafser/tanweer.json`](./tafser/tanweer.json) | 28.83 MB | Tafsir Al-Tahrir wa'l-Tanwir by Ibn Ashur (تفسير التحرير والتنوير) - advanced linguistic/rhetorical Tafseer. |
+| [`tafser/earab.json`](./tafser/earab.json) | 5.40 MB | Quranic Grammar/I'rab (إعراب القرآن) - grammatical analysis of each verse. |
+| [`tafser/maany.json`](./tafser/maany.json) | 844 KB | Vocabulary/Word Meanings (معاني الكلمات) - word-by-word meanings. |
+| [`tafser/nozool-wahidy.json`](./tafser/nozool-wahidy.json) | 2.14 MB | Asbab al-Nuzul by Al-Wahidi (أسباب النزول للواحدي) - circumstances/reasons of revelation. |
 
 ---
 
@@ -102,6 +113,18 @@ Use this to build an online/offline Quran audio player. It maps each reciter to 
   "englishNarrator": "Narrated 'Omar bin Al-Khattab:",
   "hadithText": "أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم قَالَ \"إِنَّمَا الأَعْمَالُ بِالنِّيَّاتِ...\"",
   "englishHadithText": "I heard Allah's Messenger (ﷺ) saying, \"The reward of deeds depends upon the intentions...\""
+}
+```
+
+### 6. Quran Tafseer Collections (`tafser/*.json`)
+All Tafseer files follow a unified, lightweight structure mapped directly by Surah and Ayah numbers.
+*   **Key Fields**: `id` (running index), `sura` (Surah number, 1-114), `aya` (Ayah number), `text` (The actual Tafseer/explanation text).
+```json
+{
+  "id": 1,
+  "sura": 1,
+  "aya": 1,
+  "text": "سورة الفاتحة سميت هذه السورة بالفاتحة؛ لأنه يفتتح بها القرآن العظيم..."
 }
 ```
 

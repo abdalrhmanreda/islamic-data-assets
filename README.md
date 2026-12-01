@@ -1,29 +1,62 @@
-# 📦 Islamic App Data Assets
+# Islamic App Data Assets
 
-Welcome to the shared Islamic App Data Assets library! This folder contains a curated collection of verified, structured, and production-ready JSON files representing various aspects of Islamic knowledge and practice. 
+Structured, production-tested JSON data for Islamic apps: Quran text, hadith collections, tafseer, azkar, fiqh, seerah and more. Most of it comes from **[Qurubat (قُرُبات)](https://abdalrhmanreda.vercel.app/work/qurubat/)**, a Flutter app on the App Store and Google Play, where every file here is used in production.
 
-You can use these data assets in any application (Flutter, React Native, Swift, Kotlin, Web) to jumpstart your development without having to scrape, parse, or clean the data yourself.
+Use it in any stack (Flutter, React Native, Swift, Kotlin, web). Please read [Sources & licences](#sources--licences) before shipping.
 
----
+## Files
 
-## 📁 Directory Structure & File Index
 
-Here is the index of available files and a summary of what they contain:
+### General
 
-| File Name | Size | Description |
-| :--- | :--- | :--- |
-| [`surahs.json`](./surahs.json) | 24.8 KB | Complete list of all 114 Surahs with translation, verse counts, revelation type (Meccan/Medinan), and starting page. |
-| [`azkar.json`](./azkar.json) | 60.1 KB | Standard categorised Azkar (morning, evening, travel, etc.) with repeat counts and references. |
-| [`hisn_almuslim.json`](./hisn_almuslim.json) | 119.6 KB | The complete set of supplications from the famous book *Hisn Al-Muslim* (Fortress of the Muslim). |
-| [`names_of_alluh.json`](./names_of_alluh.json) | 23.7 KB | The 99 Beautiful Names of Allah (Asma-ul-Husna) in Arabic, transliteration, and English meanings. |
-| [`reciters.json`](./reciters.json) | 154.8 KB | Metadata for famous Quran reciters, including their Arabic/English names, and base audio server links. |
-| [`prayers.json`](./prayers.json) | 86.9 KB | General and daily Quranic/prophetic prayers and supplications (Duas). |
-| [`alsonn.json`](./alsonn.json) | 22.8 KB | Selected sunnah practices, etiquettes, and prophetic habits. |
-| [`islamic_questions.json`](./islamic_questions.json) | 19.9 KB | A collection of trivia/Q&A questions for Islamic quiz features. |
-| [`night.json`](./night.json) | 7.4 KB | Evening and night-time specific supplications and prayers. |
-| [`explore.json`](./explore.json) | 1.3 KB | Categories/features configuration for home dashboard exploratory tabs. |
-| [`hadiths/books.json`](./hadiths/books.json) | 29.6 KB | Sahih Al-Bukhari books and chapters mapping. |
-| [`hadiths/hadiths.json`](./hadiths/hadiths.json) | 18.3 MB | Full Sahih Al-Bukhari Hadiths collection with Arabic text, translation, narrator, and book reference. |
+| File | Size | Contents |
+| :--- | ---: | :--- |
+| [`surahs.json`](./surahs.json) | 24.2 KB | All 114 surahs: Arabic/English names, verse count, revelation type, starting page. |
+| [`azkar.json`](./azkar.json) | 131.9 KB | Categorised azkar (morning, evening, after prayer, sleep…) with repeat counts and references. **Updated** from Qurubat. |
+| [`hisn_almuslim.json`](./hisn_almuslim.json) | 116.9 KB | The complete *Hisn Al-Muslim* (Fortress of the Muslim). |
+| [`names_of_alluh.json`](./names_of_alluh.json) | 44.3 KB | The 99 Names of Allah with meaning and explanation. **Updated** from Qurubat. |
+| [`prayers.json`](./prayers.json) | 84.9 KB | Quranic and prophetic duas. |
+| [`alsonn.json`](./alsonn.json) | 22.3 KB | Daily sunnah practices and etiquette. |
+| [`night.json`](./night.json) | 7.2 KB | Night-time supplications. |
+| [`tasbeeh.json`](./tasbeeh.json) | 9.0 KB | Tasbeeh phrases for a counter screen. |
+| [`islamic_questions.json`](./islamic_questions.json) | 326.5 KB | Quiz question bank. **Updated** from Qurubat (much larger). |
+| [`reciters.json`](./reciters.json) | 151.2 KB | Reciters with Arabic/English names and audio server links. |
+| [`explore.json`](./explore.json) | 1.4 KB | Home-screen category config. |
+
+### Quran
+
+| File | Size | Contents |
+| :--- | ---: | :--- |
+| [`quran_text/tanzil-uthmani.txt`](./quran_text/tanzil-uthmani.txt) | 1.33 MB | Tanzil Uthmani Quran text, `surah|ayah|text` per line. Verbatim, with Tanzil's notice. |
+| [`quran_text/tanzil-simple-clean.txt`](./quran_text/tanzil-simple-clean.txt) | 762.9 KB | Tanzil simple-clean text (no diacritics), useful for search and recitation matching. |
+| [`asbab_nuzul.json`](./asbab_nuzul.json) | 29.3 KB | Asbab al-Nuzul (reasons of revelation), organised by category with ayah references. |
+| [`mutashabihat.json`](./mutashabihat.json) | 13.6 KB | Curated groups of similar verses, with the differing words marked, for memorisation review. |
+| [`mutashabihat_all.json`](./mutashabihat_all.json) | 52.3 KB | Full generated index of similar verses across the Quran. |
+| [`quran_figures.json`](./quran_figures.json) | 930.2 KB | Peoples and figures mentioned in the Quran, with evidence. |
+
+### Hadith
+
+| File | Size | Contents |
+| :--- | ---: | :--- |
+| [`hadiths/books.json · hadiths/hadiths.json`](./hadiths/books.json) | 29.0 KB | Sahih Al-Bukhari: book list and full collection. |
+| `hadiths/<collection>/books.json` | per collection | Book (kitab) list for each collection below. |
+| `hadiths/<collection>/hadiths.json` | per collection | `{bookNumber: [{number, ar, en?, grade?}]}`. Collections: muslim, abudawud, tirmidhi, nasai, ibnmajah, malik, ahmed, darimi. |
+| [`forty_nawawi.json`](./forty_nawawi.json) | 70.3 KB | Al-Nawawi's Forty Hadith with explanation, topics and benefits. |
+
+### Fiqh, seerah & guides
+
+| File | Size | Contents |
+| :--- | ---: | :--- |
+| [`fiqh.json`](./fiqh.json) | 108.1 KB | Everyday fiqh: fasting, zakat, Hajj, transactions and more, with evidence. |
+| [`salah_guide.json`](./salah_guide.json) | 55.7 KB | Purification and prayer, step by step, with evidence. |
+| [`hajj_umrah/umrah.json · hajj.json · library.json`](./hajj_umrah/umrah.json) | 89.5 KB | Hajj and Umrah guide. Every ruling carries a cited Quran/hadith source or a page in Ibn Baz's *Al-Tahqiq wal-Idah*. |
+| [`seerah.json`](./seerah.json) | 507.3 KB | The Prophet's biography (seerah) in parts. |
+| [`prophet_stories.json`](./prophet_stories.json) | 508.6 KB | Stories of the prophets. |
+
+### Tafseer
+
+| File | Size | Contents |
+| :--- | ---: | :--- |
 | [`tafser/muyassar.json`](./tafser/muyassar.json) | 2.94 MB | Simplified Tafseer (التفسير الميسر) - short, clear explanations of Quranic verses. |
 | [`tafser/saady.json`](./tafser/saady.json) | 6.60 MB | Tafseer Al-Saadi (تفسير السعدي) - modern, easy-to-understand, focus on spiritual lessons. |
 | [`tafser/katheer.json`](./tafser/katheer.json) | 15.90 MB | Tafseer Ibn Kathir (تفسير ابن كثير) - classical Hadith-based exegesis. |
@@ -36,9 +69,7 @@ Here is the index of available files and a summary of what they contain:
 | [`tafser/maany.json`](./tafser/maany.json) | 844 KB | Vocabulary/Word Meanings (معاني الكلمات) - word-by-word meanings. |
 | [`tafser/nozool-wahidy.json`](./tafser/nozool-wahidy.json) | 2.14 MB | Asbab al-Nuzul by Al-Wahidi (أسباب النزول للواحدي) - circumstances/reasons of revelation. |
 
----
-
-## 🛠️ Data Schemas & Usage Examples
+## Schemas
 
 ### 1. Holy Quran Chapters (`surahs.json`)
 Ideal for building a Quran index screen.
@@ -130,6 +161,45 @@ All Tafseer files follow a unified, lightweight structure mapped directly by Sur
 
 ---
 
-## ⚖️ License & Accuracy
-*   **Accuracy Check**: All core texts (Quran chapters, Names of Allah, and Sahih Al-Bukhari) have been cross-checked with official databases like Tanzil.net and Sunnah.com.
-*   **License**: These JSON files are shared under the **MIT License**. You are free to copy, modify, distribute, and use them in commercial and non-commercial apps. However, always prioritize user verification and accuracy checks.
+### Downloaded hadith collections (`hadiths/<collection>/hadiths.json`)
+
+```json
+{
+  "1": [
+    { "number": "1", "ar": "…", "en": "…", "grade": "Sahih" }
+  ]
+}
+```
+
+Keys are book numbers matching `books.json`. `grade` is the grading carried by the source (for the Sunan: Al-Albani). Show it to readers: the Sunan include weak narrations.
+
+### Guides (`fiqh.json`, `salah_guide.json`, `asbab_nuzul.json`, `quran_figures.json`)
+
+All share one shape: `{ title, subtitle, categories: [...] }`, where each category holds items with their text and a `reference`/`source` for the evidence.
+
+## Sources & licences
+
+This repository mixes original work and third-party data. Each source keeps its own terms:
+
+| Data | Source | Terms |
+| :--- | :--- | :--- |
+| `quran_text/*` | [Tanzil Project](https://tanzil.net) | CC BY 3.0. Verbatim copies only; **do not change the text**; keep the copyright block and link to tanzil.net. |
+| Hadith collections except Bukhari | [fawazahmed0/hadith-api](https://github.com/fawazahmed0/hadith-api) (text, numbering, gradings) and [AhmedBaset/hadith-json](https://github.com/AhmedBaset/hadith-json) (Arabic book titles, Musnad Ahmad, Sunan Al-Darimi) | hadith-api: Unlicense. hadith-json: no licence published; check with its author before commercial use. |
+| Sahih Al-Bukhari | [sunnah.com](https://sunnah.com) data | Check sunnah.com's terms before commercial use. |
+| `asbab_nuzul.json` | Al-Wahidi's *Asbab al-Nuzul* (public-domain classical work), text via [tafsir.app](https://tafsir.app) by Nuqayah | tafsir.app publishes no explicit licence; credit both the book and tafsir.app. |
+| `prophet_stories.json` | [mohammed-2-5/islamic-library-data](https://github.com/mohammed-2-5/islamic-library-data) | Credit the source repository. |
+| `tafser/*` | Classical and modern tafseer works | Credit each tafseer's author. |
+| Everything else | Compiled by the Qurubat team | MIT. |
+
+Religious texts are classical works; their digitised editions belong to the projects above. When in doubt, credit the source in your app.
+
+## Accuracy
+
+- Quran text is Tanzil's, unmodified.
+- Hajj & Umrah: every ayah is checked byte-for-byte against the Mushaf text, and every hadith quote against the cited narration, by automated checks in the Qurubat project.
+- Hadith collections were verified against their published SHA-256 checksums when added here.
+- Still, review religious content with a qualified person before you publish it.
+
+## Credits
+
+Data compiled for Qurubat by [Abdalrhman Reda](https://github.com/abdalrhmanreda), [Eslam Aped Ali](https://github.com/Eslam-Aped-Ali) and Mohammed Rageh.

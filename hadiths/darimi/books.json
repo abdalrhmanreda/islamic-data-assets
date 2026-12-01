@@ -1,0 +1,386 @@
+[
+  {
+    "bookNumber": "1",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "كِتَاب الطَّهَارَةِ"
+      }
+    ],
+    "hadithStartNumber": "1",
+    "hadithEndNumber": "510",
+    "numberOfHadith": 510
+  },
+  {
+    "bookNumber": "2",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "كِتَاب الصَّلَاةِ"
+      }
+    ],
+    "hadithStartNumber": "511",
+    "hadithEndNumber": "929",
+    "numberOfHadith": 419
+  },
+  {
+    "bookNumber": "3",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "مِنْ كِتَابِ الزَّكَاةِ"
+      }
+    ],
+    "hadithStartNumber": "930",
+    "hadithEndNumber": "988",
+    "numberOfHadith": 59
+  },
+  {
+    "bookNumber": "4",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الصَّوْمِ"
+      }
+    ],
+    "hadithStartNumber": "989",
+    "hadithEndNumber": "1086",
+    "numberOfHadith": 98
+  },
+  {
+    "bookNumber": "5",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "مِنْ كِتَابِ الْمَنَاسِكِ"
+      }
+    ],
+    "hadithStartNumber": "1087",
+    "hadithEndNumber": "1239",
+    "numberOfHadith": 153
+  },
+  {
+    "bookNumber": "6",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "مِنْ كِتَابِ الْأَضَاحِيِّ"
+      }
+    ],
+    "hadithStartNumber": "1240",
+    "hadithEndNumber": "1294",
+    "numberOfHadith": 55
+  },
+  {
+    "bookNumber": "7",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الصَّيْدِ"
+      }
+    ],
+    "hadithStartNumber": "1295",
+    "hadithEndNumber": "1310",
+    "numberOfHadith": 16
+  },
+  {
+    "bookNumber": "8",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الْأَطْعِمَةِ"
+      }
+    ],
+    "hadithStartNumber": "1311",
+    "hadithEndNumber": "1373",
+    "numberOfHadith": 63
+  },
+  {
+    "bookNumber": "9",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الْأَشْرِبَةِ"
+      }
+    ],
+    "hadithStartNumber": "1374",
+    "hadithEndNumber": "1422",
+    "numberOfHadith": 49
+  },
+  {
+    "bookNumber": "10",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الرُّؤْيَا"
+      }
+    ],
+    "hadithStartNumber": "1423",
+    "hadithEndNumber": "1449",
+    "numberOfHadith": 27
+  },
+  {
+    "bookNumber": "11",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ النِّكَاحِ"
+      }
+    ],
+    "hadithStartNumber": "1450",
+    "hadithEndNumber": "1541",
+    "numberOfHadith": 92
+  },
+  {
+    "bookNumber": "12",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الطَّلَاقِ"
+      }
+    ],
+    "hadithStartNumber": "1542",
+    "hadithEndNumber": "1573",
+    "numberOfHadith": 32
+  },
+  {
+    "bookNumber": "13",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الْحُدُودِ"
+      }
+    ],
+    "hadithStartNumber": "1574",
+    "hadithEndNumber": "1606",
+    "numberOfHadith": 33
+  },
+  {
+    "bookNumber": "14",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ النُّذُورِ وَالْأَيْمَانِ"
+      }
+    ],
+    "hadithStartNumber": "1607",
+    "hadithEndNumber": "1624",
+    "numberOfHadith": 18
+  },
+  {
+    "bookNumber": "15",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الدِّيَاتِ"
+      }
+    ],
+    "hadithStartNumber": "1625",
+    "hadithEndNumber": "1662",
+    "numberOfHadith": 38
+  },
+  {
+    "bookNumber": "16",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "كِتَاب الْجِهَادِ"
+      }
+    ],
+    "hadithStartNumber": "1663",
+    "hadithEndNumber": "1710",
+    "numberOfHadith": 48
+  },
+  {
+    "bookNumber": "17",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ السِّيَرِ"
+      }
+    ],
+    "hadithStartNumber": "1711",
+    "hadithEndNumber": "1801",
+    "numberOfHadith": 91
+  },
+  {
+    "bookNumber": "18",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الْبُيُوعِ"
+      }
+    ],
+    "hadithStartNumber": "1802",
+    "hadithEndNumber": "1898",
+    "numberOfHadith": 97
+  },
+  {
+    "bookNumber": "19",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الِاسْتِئْذَانِ"
+      }
+    ],
+    "hadithStartNumber": "1899",
+    "hadithEndNumber": "1973",
+    "numberOfHadith": 75
+  },
+  {
+    "bookNumber": "20",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ الرِّقَاقِ"
+      }
+    ],
+    "hadithStartNumber": "1974",
+    "hadithEndNumber": "2110",
+    "numberOfHadith": 137
+  },
+  {
+    "bookNumber": "21",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "مِنْ كِتَابِ الْفَرَائِضِ"
+      }
+    ],
+    "hadithStartNumber": "2111",
+    "hadithEndNumber": "2435",
+    "numberOfHadith": 325
+  },
+  {
+    "bookNumber": "22",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "مِنْ كِتَابِ الْوَصَايَا"
+      }
+    ],
+    "hadithStartNumber": "2436",
+    "hadithEndNumber": "2561",
+    "numberOfHadith": 126
+  },
+  {
+    "bookNumber": "23",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "وَمِنْ كِتَابِ فَضَائِلِ الْقُرْآنِ"
+      }
+    ],
+    "hadithStartNumber": "2562",
+    "hadithEndNumber": "2757",
+    "numberOfHadith": 196
+  },
+  {
+    "bookNumber": "24",
+    "book": [
+      {
+        "lang": "en",
+        "name": ""
+      },
+      {
+        "lang": "ar",
+        "name": "سنن الدارمي"
+      }
+    ],
+    "hadithStartNumber": "2758",
+    "hadithEndNumber": "3406",
+    "numberOfHadith": 649
+  }
+]

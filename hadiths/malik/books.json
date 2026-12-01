@@ -1,0 +1,978 @@
+[
+  {
+    "bookNumber": "1",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Times of Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب وقوت الصلاة"
+      }
+    ],
+    "hadithStartNumber": "1",
+    "hadithEndNumber": "31",
+    "numberOfHadith": 31
+  },
+  {
+    "bookNumber": "2",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Purity"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الطهارة"
+      }
+    ],
+    "hadithStartNumber": "32",
+    "hadithEndNumber": "145",
+    "numberOfHadith": 114
+  },
+  {
+    "bookNumber": "3",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الصلاة"
+      }
+    ],
+    "hadithStartNumber": "146",
+    "hadithEndNumber": "221",
+    "numberOfHadith": 75
+  },
+  {
+    "bookNumber": "4",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Forgetfulness in Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب السهو"
+      }
+    ],
+    "hadithStartNumber": "222",
+    "hadithEndNumber": "224",
+    "numberOfHadith": 3
+  },
+  {
+    "bookNumber": "5",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Jumu'a"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الجمعة"
+      }
+    ],
+    "hadithStartNumber": "225",
+    "hadithEndNumber": "245",
+    "numberOfHadith": 21
+  },
+  {
+    "bookNumber": "6",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Prayer in Ramadan"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الصلاة فى رمضان"
+      }
+    ],
+    "hadithStartNumber": "246",
+    "hadithEndNumber": "253",
+    "numberOfHadith": 8
+  },
+  {
+    "bookNumber": "7",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Tahajjud"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب صلاة الليل"
+      }
+    ],
+    "hadithStartNumber": "254",
+    "hadithEndNumber": "286",
+    "numberOfHadith": 33
+  },
+  {
+    "bookNumber": "8",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Prayer in Congregation"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب صلاة الجماعة"
+      }
+    ],
+    "hadithStartNumber": "287",
+    "hadithEndNumber": "325",
+    "numberOfHadith": 39
+  },
+  {
+    "bookNumber": "9",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Shortening the Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب قصر الصلاة فى السفر"
+      }
+    ],
+    "hadithStartNumber": "326",
+    "hadithEndNumber": "427",
+    "numberOfHadith": 102
+  },
+  {
+    "bookNumber": "10",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Two 'Ids"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العيدين"
+      }
+    ],
+    "hadithStartNumber": "428",
+    "hadithEndNumber": "440",
+    "numberOfHadith": 13
+  },
+  {
+    "bookNumber": "11",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Fear Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب صلاة الخوف"
+      }
+    ],
+    "hadithStartNumber": "441",
+    "hadithEndNumber": "444",
+    "numberOfHadith": 4
+  },
+  {
+    "bookNumber": "12",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Eclipse Prayer"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب صلاة الكسوف"
+      }
+    ],
+    "hadithStartNumber": "445",
+    "hadithEndNumber": "448",
+    "numberOfHadith": 4
+  },
+  {
+    "bookNumber": "13",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Asking for Rain"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الاستسقاء"
+      }
+    ],
+    "hadithStartNumber": "449",
+    "hadithEndNumber": "454",
+    "numberOfHadith": 6
+  },
+  {
+    "bookNumber": "14",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Qibla"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب القبلة"
+      }
+    ],
+    "hadithStartNumber": "455",
+    "hadithEndNumber": "469",
+    "numberOfHadith": 15
+  },
+  {
+    "bookNumber": "15",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Qur'an"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب القرآن"
+      }
+    ],
+    "hadithStartNumber": "471",
+    "hadithEndNumber": "519",
+    "numberOfHadith": 48
+  },
+  {
+    "bookNumber": "16",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Burials"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الجنائز"
+      }
+    ],
+    "hadithStartNumber": "520",
+    "hadithEndNumber": "577",
+    "numberOfHadith": 57
+  },
+  {
+    "bookNumber": "17",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Zakat"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الزكاة"
+      }
+    ],
+    "hadithStartNumber": "578",
+    "hadithEndNumber": "629",
+    "numberOfHadith": 52
+  },
+  {
+    "bookNumber": "18",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Fasting"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الصيام"
+      }
+    ],
+    "hadithStartNumber": "630",
+    "hadithEndNumber": "689",
+    "numberOfHadith": 58
+  },
+  {
+    "bookNumber": "19",
+    "book": [
+      {
+        "lang": "en",
+        "name": "I'tikaf in Ramadan"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الاعتكاف"
+      }
+    ],
+    "hadithStartNumber": "690",
+    "hadithEndNumber": "704",
+    "numberOfHadith": 14
+  },
+  {
+    "bookNumber": "20",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Hajj"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الحج"
+      }
+    ],
+    "hadithStartNumber": "705",
+    "hadithEndNumber": "957",
+    "numberOfHadith": 251
+  },
+  {
+    "bookNumber": "21",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Jihad"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الجهاد"
+      }
+    ],
+    "hadithStartNumber": "959",
+    "hadithEndNumber": "1008",
+    "numberOfHadith": 49
+  },
+  {
+    "bookNumber": "22",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Vows and Oaths"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب النذور والأيمان"
+      }
+    ],
+    "hadithStartNumber": "1009",
+    "hadithEndNumber": "1027",
+    "numberOfHadith": 18
+  },
+  {
+    "bookNumber": "23",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Sacrificial Animals"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الضحايا"
+      }
+    ],
+    "hadithStartNumber": "1028",
+    "hadithEndNumber": "1041",
+    "numberOfHadith": 13
+  },
+  {
+    "bookNumber": "24",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Slaughtering Animals"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الذبائح"
+      }
+    ],
+    "hadithStartNumber": "1042",
+    "hadithEndNumber": "1051",
+    "numberOfHadith": 10
+  },
+  {
+    "bookNumber": "25",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Game"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الصيد"
+      }
+    ],
+    "hadithStartNumber": "1052",
+    "hadithEndNumber": "1066",
+    "numberOfHadith": 13
+  },
+  {
+    "bookNumber": "26",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The 'Aqiqa"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العقيقة"
+      }
+    ],
+    "hadithStartNumber": "1067",
+    "hadithEndNumber": "1073",
+    "numberOfHadith": 7
+  },
+  {
+    "bookNumber": "27",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Fara'id"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الفرائض"
+      }
+    ],
+    "hadithStartNumber": "1074",
+    "hadithEndNumber": "1089",
+    "numberOfHadith": 16
+  },
+  {
+    "bookNumber": "28",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Marriage"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب النكاح"
+      }
+    ],
+    "hadithStartNumber": "1091",
+    "hadithEndNumber": "1149",
+    "numberOfHadith": 59
+  },
+  {
+    "bookNumber": "29",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Divorce"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الطلاق"
+      }
+    ],
+    "hadithStartNumber": "1150",
+    "hadithEndNumber": "1271",
+    "numberOfHadith": 118
+  },
+  {
+    "bookNumber": "30",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Suckling"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الرضاع"
+      }
+    ],
+    "hadithStartNumber": "1272",
+    "hadithEndNumber": "1289",
+    "numberOfHadith": 18
+  },
+  {
+    "bookNumber": "31",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Business Transactions"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب البيوع"
+      }
+    ],
+    "hadithStartNumber": "1290",
+    "hadithEndNumber": "1385",
+    "numberOfHadith": 95
+  },
+  {
+    "bookNumber": "32",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Qirad"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب القراض"
+      }
+    ],
+    "hadithStartNumber": "1386",
+    "hadithEndNumber": "1387",
+    "numberOfHadith": 2
+  },
+  {
+    "bookNumber": "33",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Sharecropping"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب المساقاة"
+      }
+    ],
+    "hadithStartNumber": "1388",
+    "hadithEndNumber": "1388",
+    "numberOfHadith": 1
+  },
+  {
+    "bookNumber": "34",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Renting Land"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب كراء الأرض"
+      }
+    ],
+    "hadithStartNumber": "1390",
+    "hadithEndNumber": "1394",
+    "numberOfHadith": 5
+  },
+  {
+    "bookNumber": "35",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Pre-emption in Property"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الشفعة"
+      }
+    ],
+    "hadithStartNumber": "1395",
+    "hadithEndNumber": "1398",
+    "numberOfHadith": 4
+  },
+  {
+    "bookNumber": "36",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Judgements"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الأقضية"
+      }
+    ],
+    "hadithStartNumber": "1399",
+    "hadithEndNumber": "1454",
+    "numberOfHadith": 56
+  },
+  {
+    "bookNumber": "37",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Wills and Testaments"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الوصية"
+      }
+    ],
+    "hadithStartNumber": "1455",
+    "hadithEndNumber": "1463",
+    "numberOfHadith": 9
+  },
+  {
+    "bookNumber": "38",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Setting Free and Wala'"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العتق والولاء"
+      }
+    ],
+    "hadithStartNumber": "1464",
+    "hadithEndNumber": "1488",
+    "numberOfHadith": 25
+  },
+  {
+    "bookNumber": "39",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Mukatab"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب المكاتب"
+      }
+    ],
+    "hadithStartNumber": "1489",
+    "hadithEndNumber": "1496",
+    "numberOfHadith": 7
+  },
+  {
+    "bookNumber": "40",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Mudabbar"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب المدبر"
+      }
+    ],
+    "hadithStartNumber": "1497",
+    "hadithEndNumber": "1499",
+    "numberOfHadith": 3
+  },
+  {
+    "bookNumber": "41",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Hudud"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الحدود"
+      }
+    ],
+    "hadithStartNumber": "1500",
+    "hadithEndNumber": "1536",
+    "numberOfHadith": 35
+  },
+  {
+    "bookNumber": "42",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Drinks"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الأشربة"
+      }
+    ],
+    "hadithStartNumber": "1537",
+    "hadithEndNumber": "1551",
+    "numberOfHadith": 15
+  },
+  {
+    "bookNumber": "43",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Blood-Money"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العقول"
+      }
+    ],
+    "hadithStartNumber": "1552",
+    "hadithEndNumber": "1595",
+    "numberOfHadith": 43
+  },
+  {
+    "bookNumber": "44",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Oath of Qasama"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب القسامة"
+      }
+    ],
+    "hadithStartNumber": "1596",
+    "hadithEndNumber": "1596",
+    "numberOfHadith": 1
+  },
+  {
+    "bookNumber": "45",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Madina"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الْمَدِينَةِ"
+      }
+    ],
+    "hadithStartNumber": "1598",
+    "hadithEndNumber": "1622",
+    "numberOfHadith": 25
+  },
+  {
+    "bookNumber": "46",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Decree"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب القدر"
+      }
+    ],
+    "hadithStartNumber": "1623",
+    "hadithEndNumber": "1632",
+    "numberOfHadith": 10
+  },
+  {
+    "bookNumber": "47",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Good Character"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب حسن الخلق"
+      }
+    ],
+    "hadithStartNumber": "1633",
+    "hadithEndNumber": "1650",
+    "numberOfHadith": 18
+  },
+  {
+    "bookNumber": "48",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Dress"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب اللباس"
+      }
+    ],
+    "hadithStartNumber": "1651",
+    "hadithEndNumber": "1670",
+    "numberOfHadith": 20
+  },
+  {
+    "bookNumber": "49",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Description of the Prophet, may Allah Bless Him and Grant Him Peace"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب صفة النبى صلى الله عليه وسلم"
+      }
+    ],
+    "hadithStartNumber": "1671",
+    "hadithEndNumber": "1710",
+    "numberOfHadith": 40
+  },
+  {
+    "bookNumber": "50",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Evil Eye"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العين"
+      }
+    ],
+    "hadithStartNumber": "1711",
+    "hadithEndNumber": "1729",
+    "numberOfHadith": 19
+  },
+  {
+    "bookNumber": "51",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Hair"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الشعر"
+      }
+    ],
+    "hadithStartNumber": "1730",
+    "hadithEndNumber": "1746",
+    "numberOfHadith": 17
+  },
+  {
+    "bookNumber": "52",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Visions"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الرؤيا"
+      }
+    ],
+    "hadithStartNumber": "1747",
+    "hadithEndNumber": "1755",
+    "numberOfHadith": 8
+  },
+  {
+    "bookNumber": "53",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Greetings"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب السلام"
+      }
+    ],
+    "hadithStartNumber": "1756",
+    "hadithEndNumber": "1761",
+    "numberOfHadith": 6
+  },
+  {
+    "bookNumber": "54",
+    "book": [
+      {
+        "lang": "en",
+        "name": "General Subjects"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الاستئذان"
+      }
+    ],
+    "hadithStartNumber": "1763",
+    "hadithEndNumber": "1807",
+    "numberOfHadith": 45
+  },
+  {
+    "bookNumber": "55",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Oath of Allegiance"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب البيعة"
+      }
+    ],
+    "hadithStartNumber": "1808",
+    "hadithEndNumber": "1810",
+    "numberOfHadith": 3
+  },
+  {
+    "bookNumber": "56",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Speech"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الكلام"
+      }
+    ],
+    "hadithStartNumber": "1811",
+    "hadithEndNumber": "1838",
+    "numberOfHadith": 28
+  },
+  {
+    "bookNumber": "57",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Jahannam"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب جهنم"
+      }
+    ],
+    "hadithStartNumber": "1839",
+    "hadithEndNumber": "1840",
+    "numberOfHadith": 2
+  },
+  {
+    "bookNumber": "58",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Sadaqa"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب الصدقة"
+      }
+    ],
+    "hadithStartNumber": "1841",
+    "hadithEndNumber": "1855",
+    "numberOfHadith": 15
+  },
+  {
+    "bookNumber": "59",
+    "book": [
+      {
+        "lang": "en",
+        "name": "Knowledge"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب العلم"
+      }
+    ],
+    "hadithStartNumber": "1856",
+    "hadithEndNumber": "1856",
+    "numberOfHadith": 1
+  },
+  {
+    "bookNumber": "60",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Supplication of the Unjustly Wronged"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب دعوة المظلوم"
+      }
+    ],
+    "hadithStartNumber": "1857",
+    "hadithEndNumber": "1857",
+    "numberOfHadith": 1
+  },
+  {
+    "bookNumber": "61",
+    "book": [
+      {
+        "lang": "en",
+        "name": "The Names of the Prophet, may Allah Bless Him and Grant Him Peace"
+      },
+      {
+        "lang": "ar",
+        "name": "كتاب أسماء النبى صلى الله عليه وسلم"
+      }
+    ],
+    "hadithStartNumber": "1858",
+    "hadithEndNumber": "1858",
+    "numberOfHadith": 1
+  }
+]
